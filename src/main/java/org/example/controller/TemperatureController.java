@@ -1,6 +1,6 @@
 package org.example.controller;
 
-import org.example.model.TemperatureRecord;
+import org.example.pojo.TemperatureRecord;
 import org.example.service.TemperatureService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;

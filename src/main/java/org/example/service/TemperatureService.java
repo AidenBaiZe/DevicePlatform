@@ -1,6 +1,6 @@
 package org.example.service;
 
-import org.example.model.TemperatureRecord;
+import org.example.pojo.TemperatureRecord;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.jdbc.core.RowMapper;

@@ -28,9 +28,6 @@ public class DeviceWebSocketHandler implements WebSocketHandler {
             try {
                 Map<String, Object> data = objectMapper.readValue(payload, Map.class);
 
-                if(data.containsKey("command")) {
-                    handleContrlResponse()
-                }
                 String deviceId = (String) data.get("deviceId");
                 Double temperature = ((Number) data.get("temperature")).doubleValue();
                 String timestamp = (String) data.get("timestamp");
